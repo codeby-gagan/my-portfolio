@@ -231,6 +231,34 @@ footer { padding: 44px 0; border-top: 1px solid var(--border); color: var(--mute
   .cta .btn { flex: 1 1 100%; }
 }
 
+/* Extra small screen optimization */
+@media (max-width: 600px) {
+    .wrap {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px, 10vw, 52px);
+    }
+
+    .hero .role {
+        font-size: 18px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .photo {
+        width: min(240px, 75%);
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* reduce motion */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
